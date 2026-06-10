@@ -1,0 +1,11 @@
+class character:
+    def __init__(self,name,weapon):
+        self.name=name
+        self.weapon=weapon
+    def fight(self):
+        print("xxxx")
+        
+hero=character("eren","sword")
+print(hero.name)
+print(hero.weapon)
+hero.fight()
